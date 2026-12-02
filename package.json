@@ -1,0 +1,14 @@
+{
+  "name": "entry-minisave",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build:temp": "rm -rf build/dist && bun build src/index.ts --outdir build/dist --format iife --minify",
+    "watch": "bun build:temp --watch --sourcemap",
+    "build": "bun build:temp --production"
+  }
+}
