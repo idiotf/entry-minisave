@@ -1,6 +1,5 @@
 {
   "name": "entry-minisave",
-  "module": "index.ts",
   "type": "module",
   "private": true,
   "devDependencies": {

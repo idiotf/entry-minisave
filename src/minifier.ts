@@ -55,6 +55,9 @@ export interface ProjectMinifyOptions {
 export function minifyProject(project: any, options: ProjectMinifyOptions = {}) {
   const { setScriptToObject = false } = options
 
+  // Handling the case where Entry.exportProject() returns false
+  if (!project) return project
+
   project.objects.forEach((object: any) => {
     try {
       const script = Array.isArray(object.script)
