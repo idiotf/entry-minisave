@@ -26,9 +26,9 @@
   - `movable` = `null`
   - `readOnly` = `null`
   - `extensions` = `[]`
-  - `statements` = `[]`
 - `x`, `y` 같이 작품 편집 시 필요한 속성은 보존
 - `params` 배열에서 후행 `null`들을 제거한 뒤 만약 빈 배열이 되면 제거
+- 마찬가지로 `statements` 배열에서 후행 빈 배열들을 제거한 뒤 만약 빈 배열이 되면 제거
 
 ## 유의사항
 
